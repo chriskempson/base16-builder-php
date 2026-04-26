@@ -1,8 +1,8 @@
 {
     "require": {
-        "symfony/yaml": "^6.1",
-        "mustache/mustache": "^2.9",
-        "mexitek/phpcolors": "dev-master"
+        "symfony/yaml": "^8.0.8",
+        "mustache/mustache": "^3.0.0",
+        "mexitek/phpcolors": "^1.0.4"
     },
      "autoload": {
         "psr-4": {"Base16\\": "src/"}
